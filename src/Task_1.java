@@ -73,9 +73,8 @@
 void main (){
 
     Scanner activity = new Scanner(System.in);
-    char todo = activity.next().chars(0);
-    char question = q ;
-    char[] q ={
+//    char todo = activity.next().chars(0);
+    String[] q = new String[]{
             "Wake up early",
             "Help people",
             "Walk Today",
@@ -84,7 +83,7 @@ void main (){
             "Eat Early",
             "Sleep Early",
     };
-    for (){
+    for (;;){
         IO.println(q+ "y/n : ");
     }
 
