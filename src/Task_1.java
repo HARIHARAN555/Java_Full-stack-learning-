@@ -1,0 +1,92 @@
+//void main() {
+//     Scanner activity = new Scanner(System.in);
+//     Char positiveScore = "p1" ;
+//     Char negativeScore = "n1" ;
+//     if (p1.equals("y")){
+//         int p1 = +5;
+//     }else if (n1.equals("n")){
+//         int n1 = +10;
+//     }
+//
+//     IO.print("Wake up early (y/n) : ");
+//     char toDo1 = activity.next().chars(0);
+//     if (toDo1.equals("y")) {
+//         "p1";
+//     }else if (toDo1.equals("n")) {
+//         n1;
+//     }
+//    IO.print("Help people (y/n) : ");
+//    char toDo2 = activity.next().chars(0);
+//    if (toDo2.equals("y")) {
+//        p1;
+//    }else if (toDo2.equals("n")) {
+//        n1;
+//    }
+//    IO.print("Walk Today (y/n) : ");
+//    char toDo3 = activity.next().chars(0);
+//    if (toDo3.equals("y")) {
+//        p1;
+//    }else if (toDo3.equals("n")) {
+//        n1;
+//    }
+//    IO.print("Take a Car for ride (y/n) : ");
+//    char toDo4 = activity.next().chars(0);
+//    if (toDo4.equals("y")) {
+//        p1;
+//    }else if (toDo4.equals("n")) {
+//        n1;
+//    }
+//    IO.print("Kind to Someone (y/n) : ");
+//    char toDo5 = activity.next().chars(0);
+//    if (toDo5.equals("y")) {
+//        p1;
+//    }else if (toDo5.equals("n")) {
+//        n1;
+//    }
+//    IO.print("Eat Early (y/n) : ");
+//    char toDo6 = activity.next().chars(0);
+//    if (toDo6.equals("y")) {
+//        p1;
+//    }else if (toDo6.equals("n")) {
+//        n1;
+//    }
+//    IO.print("Sleep Early (y/n) : ");
+//    char toDo7 = activity.next().chars(0);
+//    if (toDo7.equals("y")) {
+//        p1;
+//    }else if (toDo7.equals("n")) {
+//        n1;
+//    }
+//    IO.println("Positive Score :" +p1);
+//    IO.println("Negative Score :" + (n1));
+//    if (n1 >= 20){
+//        IO.println("Improve Yourself");
+//    }else {
+//        IO.println("good work");
+//    }
+//
+//
+//}
+//
+//
+
+void main (){
+
+    Scanner activity = new Scanner(System.in);
+    char todo = activity.next().chars(0);
+    char question = q ;
+    char[] q ={
+            "Wake up early",
+            "Help people",
+            "Walk Today",
+            "Take a Car for ride",
+            "Kind to Someone",
+            "Eat Early",
+            "Sleep Early",
+    };
+    for (q){
+        IO.println(q+ "y/n : ");
+    }
+
+}
+
