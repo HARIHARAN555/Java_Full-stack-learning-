@@ -84,7 +84,7 @@ void main (){
             "Eat Early",
             "Sleep Early",
     };
-    for (q){
+    for (){
         IO.println(q+ "y/n : ");
     }
 
