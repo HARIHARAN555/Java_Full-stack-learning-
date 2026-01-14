@@ -78,6 +78,7 @@ void main (){
             "Wake up early",
             "Help people",
             "Walk Today",
+            "Kill bill",
             "Take a Car for ride",
             "Kind to Someone",
             "Eat Early",
