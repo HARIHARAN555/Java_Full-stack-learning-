@@ -73,21 +73,38 @@
 void main (){
 
     Scanner activity = new Scanner(System.in);
-//    char todo = activity.next().chars(0);
-    String[] q = new String[]{
-            "Wake up early",
-            "Help people",
-            "Walk Today",
-            "Kill bill",
-            "testing",
-            "Take a Car for ride",
-            "Kind to Someone",
-            "Eat Early",
-            "Sleep Early",
+    String[] questions = {
+            "Wake up early ",
+            "Help people ",
+            "Walk Today ",
+            "Kill bill ",
+            "testing ",
+            "Take a Car for ride ",
+            "Kind to Someone ",
+            "Eat Early ",
+            "Sleep Early ",
     };
-    for (;;){
-        IO.println(q+ "y/n : ");
+
+    int positiveScore = 0;
+    int negativeScore = 0;
+
+    for (String question : questions){
+        IO.print(question+ "y/n : ");
+        String answer = activity.next();
+
+        if (answer.equals("y")){
+            positiveScore += 5;
+        }else if (answer.equals("n")){
+            negativeScore -= 10;
+        } else {
+            IO.println("Invalid input, please enter y or n");
+        }
     }
+    IO.println("Total Positive Score: " + positiveScore);
+    IO.println("Total Negative Score: " + negativeScore);
+
+    int totalScore = negativeScore+positiveScore;
+    IO.println("Total Score " + totalScore);
 
 }
 
