@@ -90,11 +90,11 @@ void main (){
 
     for (String question : questions){
         IO.print(question+ "y/n : ");
-        String answer = activity.next();
+        char answer = activity.next().charAt(0);
 
-        if (answer.equals("y")){
+        if (answer =='y'){
             positiveScore += 5;
-        }else if (answer.equals("n")){
+        }else if (answer == 'n'){
             negativeScore -= 10;
         } else {
             IO.println("Invalid input, please enter y or n");
@@ -103,7 +103,7 @@ void main (){
     IO.println("Total Positive Score: " + positiveScore);
     IO.println("Total Negative Score: " + negativeScore);
 
-    int totalScore = negativeScore+positiveScore;
+    int totalScore = positiveScore-negativeScore;
     IO.println("Total Score " + totalScore);
 
 }
